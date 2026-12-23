@@ -104,16 +104,16 @@ Performed sales analysis using 10 business questions:
 
 ### Key Analytical Findings
 
-- Smartphone generated the highest product revenue in the query results.
-- Amit Roy was the highest-spending customer.
-- January 2026 was the best-selling month.
-- Electronics generated the recorded category revenue.
-- Delivered orders represented the largest order-status group.
+- Laptop generated the highest product revenue (₹11,221,000).
+- Amit Roy was the highest-spending customer (₹2,390,110).
+- June 2025 was the best-selling month (₹2,113,155).
+- Electronics generated the highest category revenue (₹16,507,500).
+- Delivered orders represented the largest order-status group (261 orders).
 - All 15 customers appeared as repeat customers.
-- Average order value was ₹3,750.
-- Keyboard was the best-selling product by quantity.
-- Delhi generated the highest city-wise revenue.
-- January recorded more orders than February.
+- Average order value was approximately ₹29,888.64.
+- Headphones was the best-selling product by quantity (409 units).
+- Kolkata generated the highest city-wise revenue (₹5,620,544).
+- March, May, and July 2025 recorded the highest monthly order count (93 each).
 
 ## 6. Entity Relationship Diagram
 
