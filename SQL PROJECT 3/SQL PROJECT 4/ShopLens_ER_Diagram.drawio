@@ -1,0 +1,47 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="xe5T6_q5McNrG-gwKwrk">
+    <mxGraphModel dx="1310" dy="1040" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="P661vwCt9QqR52wxxvwB-4" edge="1" parent="1" source="P661vwCt9QqR52wxxvwB-1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="P661vwCt9QqR52wxxvwB-2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="-60" y="3" />
+              <mxPoint x="-60" y="45" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;strong&gt;CUSTOMERS&lt;/strong&gt;&lt;br&gt;PK  customer_id&lt;br&gt;    name&lt;br&gt;    email&lt;br&gt;    city&lt;br&gt;    phone&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="144" width="136" x="-244" y="-69" as="geometry" />
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-6" edge="1" parent="1" source="P661vwCt9QqR52wxxvwB-2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="P661vwCt9QqR52wxxvwB-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="55" y="183" />
+              <mxPoint x="14" y="183" />
+              <mxPoint x="14" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;&lt;strong style=&quot;background-color: transparent; color: light-dark(rgb(27, 31, 36), rgb(207, 211, 215)); font-family: Helvetica; white-space: normal;&quot;&gt;ORDERS&lt;br&gt;&lt;/strong&gt;PK  order_id&lt;br&gt;FK  customer_id&lt;br&gt;    order_date&lt;br&gt;    status&lt;/code&gt;&lt;/pre&gt;" vertex="1">
+          <mxGeometry height="144" width="136" x="-13" y="-27" as="geometry" />
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;p&gt;&lt;strong&gt;ORDER&lt;/strong&gt;&lt;strong&gt;_&lt;/strong&gt;&lt;strong&gt;ITEMS&lt;/strong&gt;&lt;/p&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;FK  order_id&lt;br/&gt;FK  product_id&lt;br/&gt;    quantity&lt;br/&gt;    unit_price&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="136" x="34" y="248" as="geometry" />
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-9" edge="1" parent="1" source="P661vwCt9QqR52wxxvwB-7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;libavoidRouting=1;libavoidLanes=1;strokeColor=#8A94A6;strokeWidth=1.25;fontSize=11;fontColor=#5A626E;defaultLabelBackgroundColor=page;labelPadding=0 4;startSize=8;endArrow=blockThin;endFill=1;endSize=7;" target="P661vwCt9QqR52wxxvwB-5">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="261" y="256" />
+              <mxPoint x="261" y="320" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="P661vwCt9QqR52wxxvwB-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#9DB8F2;strokeWidth=1;fontSize=13;fontColor=#1B1F24;fillColor=#EEF4FF;" value="&lt;p&gt;&lt;strong&gt;PRODUCTS&lt;/strong&gt;&lt;/p&gt;&lt;div&gt;&lt;pre dir=&quot;ltr&quot;&gt;&lt;code&gt;PK  product_id&lt;br/&gt;    product_name&lt;br/&gt;    category&lt;br/&gt;    price&lt;br/&gt;    stock&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="144" width="136" x="352" y="184" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
